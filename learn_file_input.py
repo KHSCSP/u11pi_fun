@@ -7,9 +7,12 @@ find your birthday!!
 
 '''
 
+
+
 f = open("TODO filepath")  # open the file for reading
 pi = f.read() # read the data into one long string
 f.close() # close the file to release memory
+
 
 
 # remove any unwanted characters (spaces, newlines, decimals)
