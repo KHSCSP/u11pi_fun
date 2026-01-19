@@ -34,7 +34,8 @@ oneDlist = []
 
 
 # TODO convert to 2D list
-# first find useable size, round down
+# first find useable size
+# create a square 2D list
 size = int(math.sqrt(len(oneDlist)))
 mat = []
 
