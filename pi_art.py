@@ -2,8 +2,8 @@
 Backlog
 
 read in 1 million digits, cleanse
-create huge 1D list
-convert to 2D list
+create huge 1D list: [(314,159,265), ...]
+convert to square 2D list
     (optional) use lambda to sort
 create .png art!
 
@@ -15,7 +15,7 @@ from PIL import Image
 import numpy as np
 import math
 
-# TODO open, read, close
+# TODO open, read, close, cleanse
 
 
 
@@ -36,8 +36,9 @@ oneDlist = []
 # TODO convert to 2D list
 # first find useable size
 # create a square 2D list
-size = int(math.sqrt(len(oneDlist)))
 mat = []
+
+
 
 
 # TODO check a slice, length
